@@ -15,7 +15,7 @@ Físico y Científico de Datos especializado en llevar soluciones de **Machine L
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,mysql,postgres,r,cpp,matlab,pytorch,sklearn,fastapi,docker,githubactions,git,github,vscode&perline=7" alt="Tech Stack"/>
+  <img src="https://skillicons.dev/icons?i=py,mysql,postgres,r,cpp,matlab,pytorch,sklearn,fastapi,docker,githubactions,git,github,vscode&perline=14" alt="Tech Stack"/>
 </p>
 
 <p align="center">
@@ -26,6 +26,7 @@ Físico y Científico de Datos especializado en llevar soluciones de **Machine L
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <br/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Apache%20Parquet-50ABF1?style=flat-square&logo=apache&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
