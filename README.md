@@ -1,8 +1,8 @@
 <div align="center">
 
-# 👋 Pablo Muñoz Rueda
+<img src="./assets/cabecera.jpeg" width="100%" alt="Pablo Muñoz Rueda - Data Scientist & ML Engineer"/>
 
-### 🤖 Data Scientist · ML & AI Engineer 💻
+<br/>
 
 <p align="center">
   <a href="https://linkedin.com/in/pablomrueda" target="_blank">
