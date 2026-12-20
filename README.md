@@ -1,7 +1,8 @@
 <div align="center">
 
-<!-- Banner superior (puedes sustituir esta URL por un GIF subido a tu repo, ej: ./assets/banner.gif) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:1B4965&height=170&section=header&text=Pablo%20Mu%C3%B1oz%20Rueda&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Physicist%20%7C%20Data%20Scientist%20%26%20ML%20Engineer&descAlignY=60&descSize=18" width="100%"/>
+# 👋 Pablo Muñoz Rueda
+
+### 🤖 Data Scientist · ML & AI Engineer 💻
 
 <p align="center">
   <a href="https://linkedin.com/in/pablomrueda" target="_blank">
